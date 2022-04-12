@@ -1,0 +1,1 @@
+The C FrontEnd for PortAuthority is based around two stepping methods, ptrace and the Remote GDB protocol.
