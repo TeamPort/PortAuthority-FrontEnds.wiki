@@ -11,4 +11,5 @@ Reading the json files is supported by [rapidjson](https://github.com/Tencent/ra
 
 Demangling exported C++ function names is implemented by code from libiberty, internal to GCC.
 
-### Alternative Architecture support
+### Alternative Architecture Support
+Once x86 support was established, disassemblers for ARM and AVR as well as instruction json files were created for those architectures specific to this project. While they are independent work, they take some inspiration from the original design which is based on the work of others.
