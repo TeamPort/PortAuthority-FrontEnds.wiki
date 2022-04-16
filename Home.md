@@ -49,3 +49,9 @@ Used without additional parameters. Speeds up profiling.
 _--arg_ <argument>
 
 Used to pass arguments to the application being profiled.
+
+### Other Front Ends
+
+There are two other front ends, python and qemu. These are largely experimental. The python front end is intended for use with lldb and follows standard APIs to automated to use of that application. The goal was to come up with a solution where lldb is the preferred mechanism for debugging, like Apple products.
+
+The qemu front end allows users to create the analytical input by executing their program through virtualization. This is less of a front end than a full fork of the qemu project targeted at aarch64. Its useful and fast, but under developed.
